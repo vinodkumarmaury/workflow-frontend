@@ -1,0 +1,23 @@
+# Ensure environment variables are ignored
+.env
+
+# Add Node.js dependencies
+node_modules/
+
+# Ignore build output
+dist/
+
+# Ignore logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Miscellaneous
+*.bak
+*.tmp
